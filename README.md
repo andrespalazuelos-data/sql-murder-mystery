@@ -21,6 +21,9 @@ The investigation followed these steps:
 7. Cross-reference the vehicle information with the potential suspects.
 8. Determine the murderer based on the combined evidence.
 
+The complete SQL investigation can be found here:
+[View the investigation.sql file](https://github.com/andrespalazuelos-data/sql-murder-mistery/blob/main/investigation.sql)
+
 ## SQL Techniques Used
 
 - `SELECT` and `WHERE` for data filtering
@@ -36,12 +39,7 @@ The investigation followed these steps:
 
 The investigation uses information from several relational tables:
 
-- `crime_scene_report`
-- `person`
-- `interview`
-- `get_fit_now_member`
-- `get_fit_now_check_in`
-- `drivers_license`
+![SQL Murder Mystery Database Schema](https://github.com/andrespalazuelos-data/sql-murder-mistery/blob/main/schema.png)
 
 ## Investigation Results
 
@@ -53,5 +51,4 @@ The investigation narrowed the potential suspects down by combining evidence fro
 - Vehicle license plates
 - Driver's license information
 
-The final suspect was identified by matching the evidence across these different data sources.
 
